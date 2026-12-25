@@ -4,12 +4,12 @@
     "nombre": 40
   },
   "EBAY_BE::Amiga::complet": {
-    "moyenne": 186.94981799658567,
-    "nombre": 3915
+    "moyenne": 144.1293379962612,
+    "nombre": 3924
   },
   "EBAY_BE::Amiga::indetermine": {
-    "moyenne": 133.16408826725743,
-    "nombre": 7803
+    "moyenne": 109.45258601077012,
+    "nombre": 7814
   },
   "EBAY_BE::Amiga::loose": {
     "moyenne": 86.14425914658197,
@@ -20,12 +20,12 @@
     "nombre": 40
   },
   "EBAY_BE::Atari 2600::complet": {
-    "moyenne": 134.1089064886484,
-    "nombre": 2845
+    "moyenne": 136.25704459095945,
+    "nombre": 2853
   },
   "EBAY_BE::Atari 2600::indetermine": {
-    "moyenne": 147.31405018981363,
-    "nombre": 8651
+    "moyenne": 77.76257769734696,
+    "nombre": 8663
   },
   "EBAY_BE::Atari 2600::loose": {
     "moyenne": 110.46612925631813,
@@ -36,12 +36,12 @@
     "nombre": 40
   },
   "EBAY_BE::Atari ST::complet": {
-    "moyenne": 142.1651260052345,
-    "nombre": 4692
+    "moyenne": 116.0460594883913,
+    "nombre": 4700
   },
   "EBAY_BE::Atari ST::indetermine": {
-    "moyenne": 52.637670583764745,
-    "nombre": 7054
+    "moyenne": 51.6385717565776,
+    "nombre": 7066
   },
   "EBAY_BE::Atari ST::loose": {
     "moyenne": 24.967736864092657,
@@ -52,12 +52,12 @@
     "nombre": 40
   },
   "EBAY_BE::Dreamcast::complet": {
-    "moyenne": 121.30139766161827,
-    "nombre": 2981
+    "moyenne": 126.49629509146482,
+    "nombre": 2987
   },
   "EBAY_BE::Dreamcast::indetermine": {
-    "moyenne": 133.82157794076355,
-    "nombre": 8714
+    "moyenne": 100.99611989875426,
+    "nombre": 8728
   },
   "EBAY_BE::Dreamcast::loose": {
     "moyenne": 86.06524975798888,
@@ -72,12 +72,12 @@
     "nombre": 40
   },
   "EBAY_BE::Game Boy Advance::complet": {
-    "moyenne": 193.80258450091665,
-    "nombre": 798
+    "moyenne": 195.33305345662546,
+    "nombre": 801
   },
   "EBAY_BE::Game Boy Advance::indetermine": {
-    "moyenne": 105.67352027568509,
-    "nombre": 10931
+    "moyenne": 82.81040860441288,
+    "nombre": 10948
   },
   "EBAY_BE::Game Boy Advance::loose": {
     "moyenne": 67.55239285790282,
@@ -88,24 +88,24 @@
     "nombre": 40
   },
   "EBAY_BE::Game Boy Color::complet": {
-    "moyenne": 87.09623551111957,
-    "nombre": 847
+    "moyenne": 92.03180018445164,
+    "nombre": 848
   },
   "EBAY_BE::Game Boy Color::indetermine": {
-    "moyenne": 154.36657350657214,
-    "nombre": 10908
+    "moyenne": 134.31653921066874,
+    "nombre": 10927
   },
   "EBAY_BE::Game Boy Color::loose": {
     "moyenne": 68.88142624906905,
     "nombre": 25
   },
   "EBAY_BE::Game Boy::complet": {
-    "moyenne": 175.50508794566244,
-    "nombre": 806
+    "moyenne": 171.97782475381308,
+    "nombre": 807
   },
   "EBAY_BE::Game Boy::indetermine": {
-    "moyenne": 100.80446011686392,
-    "nombre": 10859
+    "moyenne": 115.70681080617516,
+    "nombre": 10878
   },
   "EBAY_BE::Game Boy::loose": {
     "moyenne": 40.03618266566679,
@@ -120,8 +120,8 @@
     "nombre": 2291
   },
   "EBAY_BE::GameCube::indetermine": {
-    "moyenne": 55.77486214665877,
-    "nombre": 9234
+    "moyenne": 48.16083825223655,
+    "nombre": 9254
   },
   "EBAY_BE::GameCube::loose": {
     "moyenne": 85.3335179116617,
@@ -132,12 +132,12 @@
     "nombre": 40
   },
   "EBAY_BE::Master System::complet": {
-    "moyenne": 44.697139881546576,
-    "nombre": 4512
+    "moyenne": 48.22659862397594,
+    "nombre": 4519
   },
   "EBAY_BE::Master System::indetermine": {
-    "moyenne": 98.18682931438042,
-    "nombre": 7137
+    "moyenne": 90.86148062977027,
+    "nombre": 7150
   },
   "EBAY_BE::Master System::loose": {
     "moyenne": 87.56747397750244,
@@ -148,12 +148,12 @@
     "nombre": 40
   },
   "EBAY_BE::Mega Drive::complet": {
-    "moyenne": 59.725325926134715,
-    "nombre": 2648
+    "moyenne": 56.852203284387485,
+    "nombre": 2651
   },
   "EBAY_BE::Mega Drive::indetermine": {
-    "moyenne": 91.44870097358614,
-    "nombre": 9064
+    "moyenne": 98.9120967567264,
+    "nombre": 9081
   },
   "EBAY_BE::Mega Drive::loose": {
     "moyenne": 77.24060243371936,
@@ -164,28 +164,28 @@
     "nombre": 40
   },
   "EBAY_BE::NES::complet": {
-    "moyenne": 35.90498460526462,
-    "nombre": 2928
+    "moyenne": 26.744814920708137,
+    "nombre": 2931
   },
   "EBAY_BE::NES::indetermine": {
-    "moyenne": 106.52488344641512,
-    "nombre": 8615
+    "moyenne": 63.403066546392665,
+    "nombre": 8631
   },
   "EBAY_BE::NES::loose": {
-    "moyenne": 58.572997297003965,
-    "nombre": 237
+    "moyenne": 58.48704770245337,
+    "nombre": 238
   },
   "EBAY_BE::Neo Geo": {
     "moyenne": 260.14976670085866,
     "nombre": 40
   },
   "EBAY_BE::Neo Geo::complet": {
-    "moyenne": 461.6929616038773,
-    "nombre": 3051
+    "moyenne": 419.0389444949988,
+    "nombre": 3056
   },
   "EBAY_BE::Neo Geo::indetermine": {
-    "moyenne": 512.9272068307121,
-    "nombre": 8669
+    "moyenne": 468.95061547972824,
+    "nombre": 8684
   },
   "EBAY_BE::Neo Geo::loose": {
     "moyenne": 268.499853064784,
@@ -196,12 +196,12 @@
     "nombre": 40
   },
   "EBAY_BE::Nintendo 3DS::complet": {
-    "moyenne": 133.25115523386242,
-    "nombre": 964
+    "moyenne": 143.26348194878307,
+    "nombre": 965
   },
   "EBAY_BE::Nintendo 3DS::indetermine": {
-    "moyenne": 155.09623964286757,
-    "nombre": 10766
+    "moyenne": 183.89396763292976,
+    "nombre": 10785
   },
   "EBAY_BE::Nintendo 3DS::loose": {
     "moyenne": 149.90802377121094,
@@ -212,12 +212,12 @@
     "nombre": 40
   },
   "EBAY_BE::Nintendo 64::complet": {
-    "moyenne": 158.53532398667392,
-    "nombre": 1568
+    "moyenne": 273.35701359181866,
+    "nombre": 1572
   },
   "EBAY_BE::Nintendo 64::indetermine": {
-    "moyenne": 79.27793800383748,
-    "nombre": 10084
+    "moyenne": 110.70404444092453,
+    "nombre": 10100
   },
   "EBAY_BE::Nintendo 64::loose": {
     "moyenne": 102.55335804609108,
@@ -228,12 +228,12 @@
     "nombre": 40
   },
   "EBAY_BE::Nintendo DS::complet": {
-    "moyenne": 135.11722627732087,
-    "nombre": 692
+    "moyenne": 156.12092098536434,
+    "nombre": 694
   },
   "EBAY_BE::Nintendo DS::indetermine": {
-    "moyenne": 69.8330622956863,
-    "nombre": 11013
+    "moyenne": 108.20136054752379,
+    "nombre": 11031
   },
   "EBAY_BE::Nintendo DS::loose": {
     "moyenne": 77.39468392580852,
@@ -248,8 +248,8 @@
     "nombre": 955
   },
   "EBAY_BE::PS Vita::indetermine": {
-    "moyenne": 179.10471085495655,
-    "nombre": 10742
+    "moyenne": 166.2541936059506,
+    "nombre": 10762
   },
   "EBAY_BE::PS Vita::loose": {
     "moyenne": 126.79170175759083,
@@ -260,12 +260,12 @@
     "nombre": 40
   },
   "EBAY_BE::PSP::complet": {
-    "moyenne": 134.9354954797949,
-    "nombre": 1035
+    "moyenne": 106.8358954841518,
+    "nombre": 1037
   },
   "EBAY_BE::PSP::indetermine": {
-    "moyenne": 84.17923249037504,
-    "nombre": 10688
+    "moyenne": 124.46461458846788,
+    "nombre": 10706
   },
   "EBAY_BE::PSP::loose": {
     "moyenne": 83.76145364226163,
@@ -276,12 +276,12 @@
     "nombre": 40
   },
   "EBAY_BE::PlayStation 1::complet": {
-    "moyenne": 88.59644088535411,
-    "nombre": 3347
+    "moyenne": 89.12183336991039,
+    "nombre": 3351
   },
   "EBAY_BE::PlayStation 1::indetermine": {
-    "moyenne": 87.08085732736251,
-    "nombre": 8317
+    "moyenne": 107.26832296848475,
+    "nombre": 8333
   },
   "EBAY_BE::PlayStation 1::loose": {
     "moyenne": 126.79952068676923,
@@ -292,12 +292,12 @@
     "nombre": 40
   },
   "EBAY_BE::PlayStation 2::complet": {
-    "moyenne": 146.39608598819598,
-    "nombre": 3872
+    "moyenne": 138.16505791546112,
+    "nombre": 3879
   },
   "EBAY_BE::PlayStation 2::indetermine": {
-    "moyenne": 177.5934204411072,
-    "nombre": 7858
+    "moyenne": 83.58190129303713,
+    "nombre": 7871
   },
   "EBAY_BE::PlayStation 2::loose": {
     "moyenne": 72.0625743985298,
@@ -308,12 +308,12 @@
     "nombre": 40
   },
   "EBAY_BE::PlayStation 3::complet": {
-    "moyenne": 163.6900527566383,
-    "nombre": 2121
+    "moyenne": 163.12154484314254,
+    "nombre": 2122
   },
   "EBAY_BE::PlayStation 3::indetermine": {
-    "moyenne": 166.59912964191724,
-    "nombre": 9610
+    "moyenne": 79.15784059574757,
+    "nombre": 9629
   },
   "EBAY_BE::PlayStation 3::loose": {
     "moyenne": 68.89924815996261,
@@ -324,12 +324,12 @@
     "nombre": 40
   },
   "EBAY_BE::Saturn::complet": {
-    "moyenne": 185.28318930348286,
-    "nombre": 4662
+    "moyenne": 136.56735725364783,
+    "nombre": 4671
   },
   "EBAY_BE::Saturn::indetermine": {
-    "moyenne": 123.7223893698385,
-    "nombre": 7038
+    "moyenne": 102.06726365502773,
+    "nombre": 7049
   },
   "EBAY_BE::Saturn::loose": {
     "moyenne": 99.52471436180966,
@@ -344,8 +344,8 @@
     "nombre": 1677
   },
   "EBAY_BE::Super Nintendo::indetermine": {
-    "moyenne": 89.09825834079146,
-    "nombre": 9966
+    "moyenne": 62.77526474289296,
+    "nombre": 9986
   },
   "EBAY_BE::Super Nintendo::loose": {
     "moyenne": 162.51602958386076,
@@ -360,24 +360,24 @@
     "nombre": 40
   },
   "EBAY_BE::Wii U::complet": {
-    "moyenne": 104.41762346185622,
-    "nombre": 1434
+    "moyenne": 90.25347994257778,
+    "nombre": 1435
   },
   "EBAY_BE::Wii U::indetermine": {
-    "moyenne": 95.1494078044709,
-    "nombre": 10076
+    "moyenne": 79.94806891346042,
+    "nombre": 10095
   },
   "EBAY_BE::Wii U::loose": {
     "moyenne": 82.28393473212093,
     "nombre": 250
   },
   "EBAY_BE::Wii::complet": {
-    "moyenne": 63.58406131052793,
-    "nombre": 2282
+    "moyenne": 62.18987740447877,
+    "nombre": 2286
   },
   "EBAY_BE::Wii::indetermine": {
-    "moyenne": 65.95279847705204,
-    "nombre": 9433
+    "moyenne": 73.99849957890665,
+    "nombre": 9449
   },
   "EBAY_BE::Wii::loose": {
     "moyenne": 35.847038468076924,
@@ -392,24 +392,24 @@
     "nombre": 40
   },
   "EBAY_BE::Xbox 360::complet": {
-    "moyenne": 52.001394458846754,
-    "nombre": 1636
+    "moyenne": 50.943685290019744,
+    "nombre": 1637
   },
   "EBAY_BE::Xbox 360::indetermine": {
-    "moyenne": 43.933611506995796,
-    "nombre": 10060
+    "moyenne": 38.495828864347686,
+    "nombre": 10079
   },
   "EBAY_BE::Xbox 360::loose": {
     "moyenne": 86.18883383291976,
     "nombre": 64
   },
   "EBAY_BE::Xbox::complet": {
-    "moyenne": 59.39903406054383,
-    "nombre": 651
+    "moyenne": 57.83917895146226,
+    "nombre": 652
   },
   "EBAY_BE::Xbox::indetermine": {
-    "moyenne": 74.73025565533122,
-    "nombre": 11099
+    "moyenne": 49.75506145002147,
+    "nombre": 11118
   },
   "EBAY_BE::Xbox::loose": {
     "moyenne": 61.39468691859375,
@@ -420,24 +420,24 @@
     "nombre": 40
   },
   "EBAY_DE::Amiga::complet": {
-    "moyenne": 182.5827454395475,
-    "nombre": 2673
+    "moyenne": 151.96284610228926,
+    "nombre": 2679
   },
   "EBAY_DE::Amiga::indetermine": {
-    "moyenne": 119.35863087809801,
-    "nombre": 9287
+    "moyenne": 71.91222786495345,
+    "nombre": 9301
   },
   "EBAY_DE::Atari 2600": {
     "moyenne": 107.81723066638617,
     "nombre": 40
   },
   "EBAY_DE::Atari 2600::complet": {
-    "moyenne": 89.63131279631341,
-    "nombre": 2877
+    "moyenne": 98.84032997103597,
+    "nombre": 2880
   },
   "EBAY_DE::Atari 2600::indetermine": {
-    "moyenne": 116.84709503445322,
-    "nombre": 9058
+    "moyenne": 149.20742390095322,
+    "nombre": 9075
   },
   "EBAY_DE::Atari 2600::loose": {
     "moyenne": 33.392619888522894,
@@ -448,12 +448,12 @@
     "nombre": 40
   },
   "EBAY_DE::Atari ST::complet": {
-    "moyenne": 130.39698589336209,
-    "nombre": 3181
+    "moyenne": 109.6557865779973,
+    "nombre": 3186
   },
   "EBAY_DE::Atari ST::indetermine": {
-    "moyenne": 46.8683336112698,
-    "nombre": 8778
+    "moyenne": 46.131533284210654,
+    "nombre": 8793
   },
   "EBAY_DE::Atari ST::loose": {
     "moyenne": 24.99,
@@ -464,12 +464,12 @@
     "nombre": 40
   },
   "EBAY_DE::Dreamcast::complet": {
-    "moyenne": 130.29804753236445,
-    "nombre": 3730
+    "moyenne": 83.21691596535263,
+    "nombre": 3737
   },
   "EBAY_DE::Dreamcast::indetermine": {
-    "moyenne": 192.3361884877658,
-    "nombre": 8238
+    "moyenne": 142.4876197638117,
+    "nombre": 8251
   },
   "EBAY_DE::Dreamcast::loose": {
     "moyenne": 15.116451210167538,
@@ -484,44 +484,44 @@
     "nombre": 40
   },
   "EBAY_DE::Game Boy Advance::complet": {
-    "moyenne": 169.57468224162193,
-    "nombre": 1233
+    "moyenne": 171.55983291957185,
+    "nombre": 1235
   },
   "EBAY_DE::Game Boy Advance::indetermine": {
-    "moyenne": 135.92206399987563,
-    "nombre": 10747
+    "moyenne": 133.45292961323852,
+    "nombre": 10765
   },
   "EBAY_DE::Game Boy Color": {
     "moyenne": 110.25883767782315,
     "nombre": 40
   },
   "EBAY_DE::Game Boy Color::complet": {
-    "moyenne": 113.29816003003259,
-    "nombre": 471
+    "moyenne": 114.29593602552771,
+    "nombre": 472
   },
   "EBAY_DE::Game Boy Color::indetermine": {
-    "moyenne": 118.12322810928639,
-    "nombre": 11509
+    "moyenne": 115.29039851983902,
+    "nombre": 11528
   },
   "EBAY_DE::Game Boy::complet": {
-    "moyenne": 186.89159743377502,
-    "nombre": 867
+    "moyenne": 191.85035781870877,
+    "nombre": 868
   },
   "EBAY_DE::Game Boy::indetermine": {
-    "moyenne": 114.64505951299779,
-    "nombre": 11113
+    "moyenne": 100.60359493751105,
+    "nombre": 11132
   },
   "EBAY_DE::GameCube": {
     "moyenne": 65.14611319159425,
     "nombre": 40
   },
   "EBAY_DE::GameCube::complet": {
-    "moyenne": 95.6395778685845,
-    "nombre": 2323
+    "moyenne": 88.6696087072628,
+    "nombre": 2327
   },
   "EBAY_DE::GameCube::indetermine": {
-    "moyenne": 170.10486581218845,
-    "nombre": 9671
+    "moyenne": 114.63073722629213,
+    "nombre": 9687
   },
   "EBAY_DE::GameCube::loose": {
     "moyenne": 89.32628125,
@@ -532,48 +532,48 @@
     "nombre": 40
   },
   "EBAY_DE::Master System::complet": {
-    "moyenne": 129.01466389778574,
-    "nombre": 4372
+    "moyenne": 155.06129040287084,
+    "nombre": 4380
   },
   "EBAY_DE::Master System::indetermine": {
-    "moyenne": 103.46066731315396,
-    "nombre": 7608
+    "moyenne": 54.211540732564885,
+    "nombre": 7620
   },
   "EBAY_DE::Mega Drive": {
     "moyenne": 61.06296443559008,
     "nombre": 40
   },
   "EBAY_DE::Mega Drive::complet": {
-    "moyenne": 58.94199149330737,
-    "nombre": 3901
+    "moyenne": 62.29661363839249,
+    "nombre": 3907
   },
   "EBAY_DE::Mega Drive::indetermine": {
-    "moyenne": 61.224207577108515,
-    "nombre": 8079
+    "moyenne": 56.498093266786206,
+    "nombre": 8093
   },
   "EBAY_DE::NES": {
     "moyenne": 89.21527767733888,
     "nombre": 40
   },
   "EBAY_DE::NES::complet": {
-    "moyenne": 126.75044072045416,
-    "nombre": 3453
+    "moyenne": 139.3728644074489,
+    "nombre": 3456
   },
   "EBAY_DE::NES::indetermine": {
-    "moyenne": 35.713536421564854,
-    "nombre": 8527
+    "moyenne": 39.943099208119364,
+    "nombre": 8544
   },
   "EBAY_DE::Neo Geo": {
     "moyenne": 294.0741848337495,
     "nombre": 40
   },
   "EBAY_DE::Neo Geo::complet": {
-    "moyenne": 390.4556749795398,
-    "nombre": 3132
+    "moyenne": 377.78891572169516,
+    "nombre": 3137
   },
   "EBAY_DE::Neo Geo::indetermine": {
-    "moyenne": 339.969412507991,
-    "nombre": 8809
+    "moyenne": 284.620101624987,
+    "nombre": 8824
   },
   "EBAY_DE::Neo Geo::loose": {
     "moyenne": 254.7993395610197,
@@ -584,60 +584,60 @@
     "nombre": 40
   },
   "EBAY_DE::Nintendo 3DS::complet": {
-    "moyenne": 249.42669436592806,
-    "nombre": 1107
+    "moyenne": 253.710786679383,
+    "nombre": 1109
   },
   "EBAY_DE::Nintendo 3DS::indetermine": {
-    "moyenne": 136.4526907475634,
-    "nombre": 10873
+    "moyenne": 169.6470758534023,
+    "nombre": 10891
   },
   "EBAY_DE::Nintendo 64": {
     "moyenne": 186.4618217928066,
     "nombre": 40
   },
   "EBAY_DE::Nintendo 64::complet": {
-    "moyenne": 304.8141832140429,
-    "nombre": 1905
+    "moyenne": 289.09205573193645,
+    "nombre": 1906
   },
   "EBAY_DE::Nintendo 64::indetermine": {
-    "moyenne": 116.66905797382393,
-    "nombre": 10115
+    "moyenne": 103.86044710579114,
+    "nombre": 10134
   },
   "EBAY_DE::Nintendo DS": {
     "moyenne": 70.36327479667536,
     "nombre": 40
   },
   "EBAY_DE::Nintendo DS::complet": {
-    "moyenne": 74.9399491241277,
-    "nombre": 595
+    "moyenne": 77.19745675550854,
+    "nombre": 596
   },
   "EBAY_DE::Nintendo DS::indetermine": {
-    "moyenne": 64.16534528754174,
-    "nombre": 11385
+    "moyenne": 64.75166031447266,
+    "nombre": 11404
   },
   "EBAY_DE::PS Vita": {
     "moyenne": 133.76963318805633,
     "nombre": 40
   },
   "EBAY_DE::PS Vita::complet": {
-    "moyenne": 195.74144744912292,
-    "nombre": 1297
+    "moyenne": 197.7593443221154,
+    "nombre": 1302
   },
   "EBAY_DE::PS Vita::indetermine": {
-    "moyenne": 175.47246486516656,
-    "nombre": 10683
+    "moyenne": 163.94039216994037,
+    "nombre": 10698
   },
   "EBAY_DE::PSP": {
     "moyenne": 75.0787244339972,
     "nombre": 40
   },
   "EBAY_DE::PSP::complet": {
-    "moyenne": 80.45405538911152,
-    "nombre": 1467
+    "moyenne": 83.2389470807448,
+    "nombre": 1468
   },
   "EBAY_DE::PSP::indetermine": {
-    "moyenne": 60.51113946952816,
-    "nombre": 10512
+    "moyenne": 61.58766622937018,
+    "nombre": 10531
   },
   "EBAY_DE::PSP::loose": {
     "moyenne": 5.99,
@@ -648,12 +648,12 @@
     "nombre": 40
   },
   "EBAY_DE::PlayStation 1::complet": {
-    "moyenne": 93.07988348119258,
-    "nombre": 908
+    "moyenne": 105.3529009590137,
+    "nombre": 909
   },
   "EBAY_DE::PlayStation 1::indetermine": {
-    "moyenne": 65.9888583525787,
-    "nombre": 11087
+    "moyenne": 74.59337556783808,
+    "nombre": 11106
   },
   "EBAY_DE::PlayStation 1::loose": {
     "moyenne": 210.38787499999998,
@@ -664,36 +664,36 @@
     "nombre": 40
   },
   "EBAY_DE::PlayStation 2::complet": {
-    "moyenne": 94.28578387500801,
-    "nombre": 762
+    "moyenne": 81.6114162937568,
+    "nombre": 763
   },
   "EBAY_DE::PlayStation 2::indetermine": {
-    "moyenne": 73.30712366727592,
-    "nombre": 11258
+    "moyenne": 64.68556733951975,
+    "nombre": 11277
   },
   "EBAY_DE::PlayStation 3": {
     "moyenne": 55.722054568269726,
     "nombre": 40
   },
   "EBAY_DE::PlayStation 3::complet": {
-    "moyenne": 143.88254366570797,
-    "nombre": 671
+    "moyenne": 130.802362798474,
+    "nombre": 673
   },
   "EBAY_DE::PlayStation 3::indetermine": {
-    "moyenne": 156.19114811147344,
-    "nombre": 11329
+    "moyenne": 115.75528260114258,
+    "nombre": 11347
   },
   "EBAY_DE::Saturn": {
     "moyenne": 132.96393152772936,
     "nombre": 40
   },
   "EBAY_DE::Saturn::complet": {
-    "moyenne": 69.72743913963005,
-    "nombre": 3689
+    "moyenne": 75.49182969456567,
+    "nombre": 3696
   },
   "EBAY_DE::Saturn::indetermine": {
-    "moyenne": 203.56724693603292,
-    "nombre": 8287
+    "moyenne": 217.975547685618,
+    "nombre": 8300
   },
   "EBAY_DE::Saturn::loose": {
     "moyenne": 50.336746250000004,
@@ -704,12 +704,12 @@
     "nombre": 40
   },
   "EBAY_DE::Super Nintendo::complet": {
-    "moyenne": 127.38453299081588,
-    "nombre": 1513
+    "moyenne": 120.27685304219351,
+    "nombre": 1514
   },
   "EBAY_DE::Super Nintendo::indetermine": {
-    "moyenne": 71.05134449707082,
-    "nombre": 10466
+    "moyenne": 78.27803268410473,
+    "nombre": 10485
   },
   "EBAY_DE::Super Nintendo::loose": {
     "moyenne": 39.99,
@@ -724,20 +724,20 @@
     "nombre": 40
   },
   "EBAY_DE::Wii U::complet": {
-    "moyenne": 100.74348235969899,
-    "nombre": 1101
+    "moyenne": 94.94179100488252,
+    "nombre": 1103
   },
   "EBAY_DE::Wii U::indetermine": {
-    "moyenne": 122.81403356892977,
-    "nombre": 10859
+    "moyenne": 112.90947397447096,
+    "nombre": 10877
   },
   "EBAY_DE::Wii::complet": {
     "moyenne": 64.48357084007161,
     "nombre": 148
   },
   "EBAY_DE::Wii::indetermine": {
-    "moyenne": 80.72956497878609,
-    "nombre": 11812
+    "moyenne": 82.43602342093345,
+    "nombre": 11832
   },
   "EBAY_DE::Xbox": {
     "moyenne": 98.77483467015637,
@@ -748,32 +748,32 @@
     "nombre": 40
   },
   "EBAY_DE::Xbox 360::complet": {
-    "moyenne": 96.10090308950859,
-    "nombre": 569
+    "moyenne": 96.99540248216996,
+    "nombre": 571
   },
   "EBAY_DE::Xbox 360::indetermine": {
-    "moyenne": 44.46073646710575,
-    "nombre": 11391
+    "moyenne": 32.12909519200117,
+    "nombre": 11409
   },
   "EBAY_DE::Xbox::complet": {
-    "moyenne": 60.605624589475156,
-    "nombre": 1204
+    "moyenne": 94.8762887658958,
+    "nombre": 1206
   },
   "EBAY_DE::Xbox::indetermine": {
-    "moyenne": 76.88015956660075,
-    "nombre": 10776
+    "moyenne": 87.81824818054193,
+    "nombre": 10794
   },
   "EBAY_ES::Amiga": {
     "moyenne": 167.8145435383195,
     "nombre": 40
   },
   "EBAY_ES::Amiga::complet": {
-    "moyenne": 175.58294065495718,
-    "nombre": 2802
+    "moyenne": 171.34417417797673,
+    "nombre": 2807
   },
   "EBAY_ES::Amiga::indetermine": {
-    "moyenne": 207.04088230526852,
-    "nombre": 9014
+    "moyenne": 172.38015699114428,
+    "nombre": 9029
   },
   "EBAY_ES::Amiga::loose": {
     "moyenne": 33.069322500000006,
@@ -784,12 +784,12 @@
     "nombre": 40
   },
   "EBAY_ES::Atari 2600::complet": {
-    "moyenne": 87.21025127533342,
-    "nombre": 1399
+    "moyenne": 82.9787135840334,
+    "nombre": 1400
   },
   "EBAY_ES::Atari 2600::indetermine": {
-    "moyenne": 76.88941814928619,
-    "nombre": 10402
+    "moyenne": 75.5488559421008,
+    "nombre": 10421
   },
   "EBAY_ES::Atari 2600::loose": {
     "moyenne": 23.09525060464359,
@@ -800,12 +800,12 @@
     "nombre": 40
   },
   "EBAY_ES::Atari ST::complet": {
-    "moyenne": 81.95882205165418,
-    "nombre": 2853
+    "moyenne": 85.6775639161013,
+    "nombre": 2857
   },
   "EBAY_ES::Atari ST::indetermine": {
-    "moyenne": 148.86899037541158,
-    "nombre": 9004
+    "moyenne": 123.89187301115467,
+    "nombre": 9020
   },
   "EBAY_ES::Atari ST::loose": {
     "moyenne": 16.9,
@@ -816,12 +816,12 @@
     "nombre": 40
   },
   "EBAY_ES::Dreamcast::complet": {
-    "moyenne": 105.24782971602299,
-    "nombre": 1274
+    "moyenne": 108.96065525861954,
+    "nombre": 1275
   },
   "EBAY_ES::Dreamcast::indetermine": {
-    "moyenne": 97.65660821510217,
-    "nombre": 10649
+    "moyenne": 115.5927670456563,
+    "nombre": 10668
   },
   "EBAY_ES::Dreamcast::loose": {
     "moyenne": 46.31177235288516,
@@ -836,12 +836,12 @@
     "nombre": 40
   },
   "EBAY_ES::Game Boy Advance::complet": {
-    "moyenne": 217.3515037904121,
-    "nombre": 343
+    "moyenne": 217.74127822185028,
+    "nombre": 344
   },
   "EBAY_ES::Game Boy Advance::indetermine": {
-    "moyenne": 167.70143547371188,
-    "nombre": 11551
+    "moyenne": 126.39648345448704,
+    "nombre": 11570
   },
   "EBAY_ES::Game Boy Advance::loose": {
     "moyenne": 40.29623682752597,
@@ -856,20 +856,20 @@
     "nombre": 394
   },
   "EBAY_ES::Game Boy Color::indetermine": {
-    "moyenne": 191.1744258411972,
-    "nombre": 11503
+    "moyenne": 164.74730210774632,
+    "nombre": 11523
   },
   "EBAY_ES::Game Boy Color::loose": {
     "moyenne": 119.68755797251531,
     "nombre": 23
   },
   "EBAY_ES::Game Boy::complet": {
-    "moyenne": 65.0014932995773,
-    "nombre": 701
+    "moyenne": 56.59376930464071,
+    "nombre": 702
   },
   "EBAY_ES::Game Boy::indetermine": {
-    "moyenne": 131.60491133440905,
-    "nombre": 11149
+    "moyenne": 143.31844173043987,
+    "nombre": 11168
   },
   "EBAY_ES::Game Boy::loose": {
     "moyenne": 39.045276816983986,
@@ -880,12 +880,12 @@
     "nombre": 40
   },
   "EBAY_ES::GameCube::complet": {
-    "moyenne": 164.72389080201586,
-    "nombre": 1758
+    "moyenne": 181.26530718171347,
+    "nombre": 1759
   },
   "EBAY_ES::GameCube::indetermine": {
-    "moyenne": 86.97108477008774,
-    "nombre": 10170
+    "moyenne": 78.72027122993188,
+    "nombre": 10189
   },
   "EBAY_ES::GameCube::loose": {
     "moyenne": 86.40763281852648,
@@ -900,8 +900,8 @@
     "nombre": 2660
   },
   "EBAY_ES::Master System::indetermine": {
-    "moyenne": 68.23406685299493,
-    "nombre": 9256
+    "moyenne": 75.79890024189103,
+    "nombre": 9276
   },
   "EBAY_ES::Master System::loose": {
     "moyenne": 48.3259493658125,
@@ -916,8 +916,8 @@
     "nombre": 2033
   },
   "EBAY_ES::Mega Drive::indetermine": {
-    "moyenne": 90.0318249500258,
-    "nombre": 9866
+    "moyenne": 71.50424371615959,
+    "nombre": 9886
   },
   "EBAY_ES::Mega Drive::loose": {
     "moyenne": 75.34779736893485,
@@ -928,12 +928,12 @@
     "nombre": 40
   },
   "EBAY_ES::NES::complet": {
-    "moyenne": 83.32086641490065,
-    "nombre": 1670
+    "moyenne": 82.07273645266555,
+    "nombre": 1671
   },
   "EBAY_ES::NES::indetermine": {
-    "moyenne": 79.33362939096735,
-    "nombre": 10181
+    "moyenne": 114.27638495662663,
+    "nombre": 10200
   },
   "EBAY_ES::NES::loose": {
     "moyenne": 36.947747562026834,
@@ -944,12 +944,12 @@
     "nombre": 40
   },
   "EBAY_ES::Neo Geo::complet": {
-    "moyenne": 452.1049868601177,
-    "nombre": 2109
+    "moyenne": 437.1709412971493,
+    "nombre": 2113
   },
   "EBAY_ES::Neo Geo::indetermine": {
-    "moyenne": 373.8485600626203,
-    "nombre": 9704
+    "moyenne": 395.79153957997715,
+    "nombre": 9720
   },
   "EBAY_ES::Neo Geo::loose": {
     "moyenne": 166.947453125,
@@ -964,8 +964,8 @@
     "nombre": 771
   },
   "EBAY_ES::Nintendo 3DS::indetermine": {
-    "moyenne": 162.6854002948409,
-    "nombre": 11142
+    "moyenne": 158.14201253162412,
+    "nombre": 11162
   },
   "EBAY_ES::Nintendo 3DS::loose": {
     "moyenne": 117.15974842812501,
@@ -976,12 +976,12 @@
     "nombre": 40
   },
   "EBAY_ES::Nintendo 64::complet": {
-    "moyenne": 116.0402230068834,
-    "nombre": 993
+    "moyenne": 116.63268955585089,
+    "nombre": 994
   },
   "EBAY_ES::Nintendo 64::indetermine": {
-    "moyenne": 110.92373291991557,
-    "nombre": 10887
+    "moyenne": 124.39666813314072,
+    "nombre": 10906
   },
   "EBAY_ES::Nintendo 64::loose": {
     "moyenne": 41.71350460092248,
@@ -992,12 +992,12 @@
     "nombre": 40
   },
   "EBAY_ES::Nintendo DS::complet": {
-    "moyenne": 88.7636809173905,
-    "nombre": 641
+    "moyenne": 77.67525946281464,
+    "nombre": 643
   },
   "EBAY_ES::Nintendo DS::indetermine": {
-    "moyenne": 77.41433749660725,
-    "nombre": 11220
+    "moyenne": 65.95004149559301,
+    "nombre": 11238
   },
   "EBAY_ES::Nintendo DS::loose": {
     "moyenne": 57.656803009469684,
@@ -1008,12 +1008,12 @@
     "nombre": 40
   },
   "EBAY_ES::PS Vita::complet": {
-    "moyenne": 200.6244584367743,
-    "nombre": 1034
+    "moyenne": 195.96028967125815,
+    "nombre": 1035
   },
   "EBAY_ES::PS Vita::indetermine": {
-    "moyenne": 186.17361405463063,
-    "nombre": 10799
+    "moyenne": 202.3703185637411,
+    "nombre": 10818
   },
   "EBAY_ES::PS Vita::loose": {
     "moyenne": 195.10314851423712,
@@ -1028,24 +1028,24 @@
     "nombre": 1035
   },
   "EBAY_ES::PSP::indetermine": {
-    "moyenne": 79.4667605360388,
-    "nombre": 10853
+    "moyenne": 84.30643440586852,
+    "nombre": 10872
   },
   "EBAY_ES::PSP::loose": {
-    "moyenne": 132.7640566339864,
-    "nombre": 32
+    "moyenne": 132.33444813888843,
+    "nombre": 33
   },
   "EBAY_ES::PlayStation 1": {
     "moyenne": 52.03835567415064,
     "nombre": 40
   },
   "EBAY_ES::PlayStation 1::complet": {
-    "moyenne": 69.69293769476545,
-    "nombre": 3147
+    "moyenne": 71.16509280752815,
+    "nombre": 3151
   },
   "EBAY_ES::PlayStation 1::indetermine": {
-    "moyenne": 75.76183631040632,
-    "nombre": 8779
+    "moyenne": 60.71749044835261,
+    "nombre": 8795
   },
   "EBAY_ES::PlayStation 1::loose": {
     "moyenne": 56.1979707916015,
@@ -1056,12 +1056,12 @@
     "nombre": 40
   },
   "EBAY_ES::PlayStation 2::complet": {
-    "moyenne": 95.18352527401753,
-    "nombre": 3615
+    "moyenne": 85.57761863905961,
+    "nombre": 3620
   },
   "EBAY_ES::PlayStation 2::indetermine": {
-    "moyenne": 147.32326763135066,
-    "nombre": 8322
+    "moyenne": 69.05247513031435,
+    "nombre": 8337
   },
   "EBAY_ES::PlayStation 2::loose": {
     "moyenne": 39.9,
@@ -1072,12 +1072,12 @@
     "nombre": 40
   },
   "EBAY_ES::PlayStation 3::complet": {
-    "moyenne": 111.0902837499339,
-    "nombre": 1243
+    "moyenne": 127.01698000932726,
+    "nombre": 1245
   },
   "EBAY_ES::PlayStation 3::indetermine": {
-    "moyenne": 110.15245699143264,
-    "nombre": 10694
+    "moyenne": 86.61068472398196,
+    "nombre": 10712
   },
   "EBAY_ES::PlayStation 3::loose": {
     "moyenne": 99.25745,
@@ -1088,12 +1088,12 @@
     "nombre": 40
   },
   "EBAY_ES::Saturn::complet": {
-    "moyenne": 136.67971109662426,
-    "nombre": 3014
+    "moyenne": 188.13834126731103,
+    "nombre": 3016
   },
   "EBAY_ES::Saturn::indetermine": {
-    "moyenne": 137.72968998383342,
-    "nombre": 8922
+    "moyenne": 92.80172921637457,
+    "nombre": 8940
   },
   "EBAY_ES::Saturn::loose": {
     "moyenne": 87.72165125,
@@ -1104,12 +1104,12 @@
     "nombre": 40
   },
   "EBAY_ES::Super Nintendo::complet": {
-    "moyenne": 93.84319840668505,
-    "nombre": 1311
+    "moyenne": 91.01671864568229,
+    "nombre": 1312
   },
   "EBAY_ES::Super Nintendo::indetermine": {
-    "moyenne": 35.41415370505512,
-    "nombre": 10556
+    "moyenne": 52.046222735782116,
+    "nombre": 10575
   },
   "EBAY_ES::Super Nintendo::loose": {
     "moyenne": 35.78430352732498,
@@ -1128,20 +1128,20 @@
     "nombre": 659
   },
   "EBAY_ES::Wii U::indetermine": {
-    "moyenne": 80.67228835500723,
-    "nombre": 11144
+    "moyenne": 104.06833844774704,
+    "nombre": 11164
   },
   "EBAY_ES::Wii U::loose": {
     "moyenne": 73.58285681054778,
     "nombre": 17
   },
   "EBAY_ES::Wii::complet": {
-    "moyenne": 75.93280473430237,
-    "nombre": 2258
+    "moyenne": 68.76477365133542,
+    "nombre": 2262
   },
   "EBAY_ES::Wii::indetermine": {
-    "moyenne": 76.32079537958113,
-    "nombre": 9520
+    "moyenne": 52.80939221300138,
+    "nombre": 9536
   },
   "EBAY_ES::Wii::loose": {
     "moyenne": 10.772607940055856,
@@ -1156,24 +1156,24 @@
     "nombre": 40
   },
   "EBAY_ES::Xbox 360::complet": {
-    "moyenne": 46.648282988354566,
-    "nombre": 838
+    "moyenne": 46.393540540101384,
+    "nombre": 839
   },
   "EBAY_ES::Xbox 360::indetermine": {
-    "moyenne": 42.84573036819745,
-    "nombre": 11032
+    "moyenne": 66.75318378360643,
+    "nombre": 11051
   },
   "EBAY_ES::Xbox 360::loose": {
     "moyenne": 16.788548606211307,
     "nombre": 10
   },
   "EBAY_ES::Xbox::complet": {
-    "moyenne": 62.98750621019493,
-    "nombre": 348
+    "moyenne": 60.88938027866569,
+    "nombre": 349
   },
   "EBAY_ES::Xbox::indetermine": {
-    "moyenne": 45.48023735083371,
-    "nombre": 11528
+    "moyenne": 25.43326606914889,
+    "nombre": 11547
   },
   "EBAY_ES::Xbox::loose": {
     "moyenne": 36.6975,
@@ -1184,12 +1184,12 @@
     "nombre": 40
   },
   "EBAY_FR::Amiga::complet": {
-    "moyenne": 201.92572706955337,
-    "nombre": 4292
+    "moyenne": 145.0653105571444,
+    "nombre": 4304
   },
   "EBAY_FR::Amiga::indetermine": {
-    "moyenne": 82.3685784957644,
-    "nombre": 7807
+    "moyenne": 72.65411360352034,
+    "nombre": 7815
   },
   "EBAY_FR::Amiga::loose": {
     "moyenne": 12.0,
@@ -1200,28 +1200,28 @@
     "nombre": 40
   },
   "EBAY_FR::Atari 2600::complet": {
-    "moyenne": 109.54108396735418,
-    "nombre": 5456
+    "moyenne": 139.38453489640654,
+    "nombre": 5466
   },
   "EBAY_FR::Atari 2600::indetermine": {
-    "moyenne": 115.171160933754,
-    "nombre": 5551
+    "moyenne": 108.31026304735323,
+    "nombre": 5559
   },
   "EBAY_FR::Atari 2600::loose": {
-    "moyenne": 66.87269042277507,
-    "nombre": 1093
+    "moyenne": 69.88776883045499,
+    "nombre": 1095
   },
   "EBAY_FR::Atari ST": {
     "moyenne": 47.476120594606286,
     "nombre": 40
   },
   "EBAY_FR::Atari ST::complet": {
-    "moyenne": 62.55170133618367,
-    "nombre": 3963
+    "moyenne": 65.7588483586087,
+    "nombre": 3976
   },
   "EBAY_FR::Atari ST::indetermine": {
-    "moyenne": 104.46552887093308,
-    "nombre": 7989
+    "moyenne": 115.10673040565771,
+    "nombre": 7996
   },
   "EBAY_FR::Atari ST::loose": {
     "moyenne": 22.783700207449925,
@@ -1232,12 +1232,12 @@
     "nombre": 40
   },
   "EBAY_FR::Dreamcast::complet": {
-    "moyenne": 122.09118658711812,
-    "nombre": 2843
+    "moyenne": 85.7404469027457,
+    "nombre": 2852
   },
   "EBAY_FR::Dreamcast::indetermine": {
-    "moyenne": 69.38764284208682,
-    "nombre": 9225
+    "moyenne": 62.47571468441616,
+    "nombre": 9236
   },
   "EBAY_FR::Dreamcast::loose": {
     "moyenne": 171.93956107181515,
@@ -1252,12 +1252,12 @@
     "nombre": 40
   },
   "EBAY_FR::Game Boy Advance::complet": {
-    "moyenne": 190.2633974651207,
-    "nombre": 2770
+    "moyenne": 150.02372393552716,
+    "nombre": 2774
   },
   "EBAY_FR::Game Boy Advance::indetermine": {
-    "moyenne": 99.94608946710484,
-    "nombre": 8994
+    "moyenne": 126.67728620127517,
+    "nombre": 9010
   },
   "EBAY_FR::Game Boy Advance::loose": {
     "moyenne": 73.31163076970775,
@@ -1268,24 +1268,24 @@
     "nombre": 40
   },
   "EBAY_FR::Game Boy Color::complet": {
-    "moyenne": 152.9658254690787,
-    "nombre": 1719
+    "moyenne": 149.18945890140935,
+    "nombre": 1721
   },
   "EBAY_FR::Game Boy Color::indetermine": {
-    "moyenne": 100.20249922829694,
-    "nombre": 10357
+    "moyenne": 107.56516315073087,
+    "nombre": 10375
   },
   "EBAY_FR::Game Boy Color::loose": {
     "moyenne": 77.67672141926029,
     "nombre": 84
   },
   "EBAY_FR::Game Boy::complet": {
-    "moyenne": 128.7853703369674,
-    "nombre": 2875
+    "moyenne": 136.93106257204235,
+    "nombre": 2880
   },
   "EBAY_FR::Game Boy::indetermine": {
-    "moyenne": 115.64539305840826,
-    "nombre": 9093
+    "moyenne": 131.438105116987,
+    "nombre": 9108
   },
   "EBAY_FR::Game Boy::loose": {
     "moyenne": 33.49797243224098,
@@ -1296,12 +1296,12 @@
     "nombre": 40
   },
   "EBAY_FR::GameCube::complet": {
-    "moyenne": 84.86442167001037,
-    "nombre": 2935
+    "moyenne": 84.52347964347372,
+    "nombre": 2940
   },
   "EBAY_FR::GameCube::indetermine": {
-    "moyenne": 113.8055803353682,
-    "nombre": 9079
+    "moyenne": 104.83018792366742,
+    "nombre": 9094
   },
   "EBAY_FR::GameCube::loose": {
     "moyenne": 30.854195451956773,
@@ -1312,12 +1312,12 @@
     "nombre": 40
   },
   "EBAY_FR::Master System::complet": {
-    "moyenne": 60.77223687944603,
-    "nombre": 4519
+    "moyenne": 55.472118484892725,
+    "nombre": 4528
   },
   "EBAY_FR::Master System::indetermine": {
-    "moyenne": 41.69540931851165,
-    "nombre": 7382
+    "moyenne": 54.25395099569405,
+    "nombre": 7393
   },
   "EBAY_FR::Master System::loose": {
     "moyenne": 77.45226540900754,
@@ -1328,12 +1328,12 @@
     "nombre": 40
   },
   "EBAY_FR::Mega Drive::complet": {
-    "moyenne": 103.51922683729997,
-    "nombre": 4293
+    "moyenne": 108.91463316789523,
+    "nombre": 4302
   },
   "EBAY_FR::Mega Drive::indetermine": {
-    "moyenne": 154.8695110785584,
-    "nombre": 7687
+    "moyenne": 185.03936096379311,
+    "nombre": 7698
   },
   "EBAY_FR::Mega Drive::loose": {
     "moyenne": 20.664148770487568,
@@ -1344,12 +1344,12 @@
     "nombre": 40
   },
   "EBAY_FR::NES::complet": {
-    "moyenne": 67.56534234994848,
-    "nombre": 3822
+    "moyenne": 81.74988603133929,
+    "nombre": 3833
   },
   "EBAY_FR::NES::indetermine": {
-    "moyenne": 107.47863518455381,
-    "nombre": 8008
+    "moyenne": 392.1227995728689,
+    "nombre": 8017
   },
   "EBAY_FR::NES::loose": {
     "moyenne": 19.996986401249504,
@@ -1360,12 +1360,12 @@
     "nombre": 40
   },
   "EBAY_FR::Neo Geo::complet": {
-    "moyenne": 443.7614795178135,
-    "nombre": 3102
+    "moyenne": 747.5181315050456,
+    "nombre": 3106
   },
   "EBAY_FR::Neo Geo::indetermine": {
-    "moyenne": 414.87694747189903,
-    "nombre": 8955
+    "moyenne": 394.9003608408012,
+    "nombre": 8971
   },
   "EBAY_FR::Neo Geo::loose": {
     "moyenne": 412.4997209554046,
@@ -1376,12 +1376,12 @@
     "nombre": 40
   },
   "EBAY_FR::Nintendo 3DS::complet": {
-    "moyenne": 151.7562960057241,
-    "nombre": 2064
+    "moyenne": 172.6023477845153,
+    "nombre": 2067
   },
   "EBAY_FR::Nintendo 3DS::indetermine": {
-    "moyenne": 141.6705326138481,
-    "nombre": 10038
+    "moyenne": 103.63455295237227,
+    "nombre": 10055
   },
   "EBAY_FR::Nintendo 3DS::loose": {
     "moyenne": 85.98735034129089,
@@ -1392,12 +1392,12 @@
     "nombre": 40
   },
   "EBAY_FR::Nintendo 64::complet": {
-    "moyenne": 77.38356799279293,
-    "nombre": 4251
+    "moyenne": 77.13579098397153,
+    "nombre": 4260
   },
   "EBAY_FR::Nintendo 64::indetermine": {
-    "moyenne": 61.768101425722655,
-    "nombre": 7715
+    "moyenne": 86.34956126915506,
+    "nombre": 7726
   },
   "EBAY_FR::Nintendo 64::loose": {
     "moyenne": 32.205740261118734,
@@ -1408,12 +1408,12 @@
     "nombre": 40
   },
   "EBAY_FR::Nintendo DS::complet": {
-    "moyenne": 108.68993747800812,
-    "nombre": 1273
+    "moyenne": 105.7514468563069,
+    "nombre": 1274
   },
   "EBAY_FR::Nintendo DS::indetermine": {
-    "moyenne": 46.66126986436936,
-    "nombre": 10760
+    "moyenne": 66.57254996603235,
+    "nombre": 10779
   },
   "EBAY_FR::Nintendo DS::loose": {
     "moyenne": 26.72959933714901,
@@ -1424,12 +1424,12 @@
     "nombre": 40
   },
   "EBAY_FR::PS Vita::complet": {
-    "moyenne": 350.20107493151164,
-    "nombre": 2070
+    "moyenne": 335.4852417973204,
+    "nombre": 2077
   },
   "EBAY_FR::PS Vita::indetermine": {
-    "moyenne": 207.07571251360878,
-    "nombre": 9865
+    "moyenne": 127.8675625061743,
+    "nombre": 9878
   },
   "EBAY_FR::PS Vita::loose": {
     "moyenne": 65.00755591480547,
@@ -1440,12 +1440,12 @@
     "nombre": 40
   },
   "EBAY_FR::PSP::complet": {
-    "moyenne": 188.50131809924073,
-    "nombre": 1041
+    "moyenne": 166.00505072769622,
+    "nombre": 1044
   },
   "EBAY_FR::PSP::indetermine": {
-    "moyenne": 79.26305017505697,
-    "nombre": 10991
+    "moyenne": 68.14751740564654,
+    "nombre": 11008
   },
   "EBAY_FR::PSP::loose": {
     "moyenne": 77.484,
@@ -1456,12 +1456,12 @@
     "nombre": 40
   },
   "EBAY_FR::PlayStation 1::complet": {
-    "moyenne": 97.17173529298826,
-    "nombre": 3614
+    "moyenne": 66.65533943680641,
+    "nombre": 3617
   },
   "EBAY_FR::PlayStation 1::indetermine": {
-    "moyenne": 57.6095438553475,
-    "nombre": 8398
+    "moyenne": 157.32697346986868,
+    "nombre": 8415
   },
   "EBAY_FR::PlayStation 1::loose": {
     "moyenne": 25.480957434212314,
@@ -1472,28 +1472,28 @@
     "nombre": 40
   },
   "EBAY_FR::PlayStation 2::complet": {
-    "moyenne": 102.36435488486231,
-    "nombre": 2645
+    "moyenne": 146.01871569366608,
+    "nombre": 2648
   },
   "EBAY_FR::PlayStation 2::indetermine": {
-    "moyenne": 76.0308010980113,
-    "nombre": 9398
+    "moyenne": 82.25895748836217,
+    "nombre": 9414
   },
   "EBAY_FR::PlayStation 2::loose": {
-    "moyenne": 13.818671941275568,
-    "nombre": 117
+    "moyenne": 12.081871150084233,
+    "nombre": 118
   },
   "EBAY_FR::PlayStation 3": {
     "moyenne": 76.74061327013229,
     "nombre": 40
   },
   "EBAY_FR::PlayStation 3::complet": {
-    "moyenne": 54.028224726213665,
-    "nombre": 1599
+    "moyenne": 59.277539065468986,
+    "nombre": 1606
   },
   "EBAY_FR::PlayStation 3::indetermine": {
-    "moyenne": 115.66421489128454,
-    "nombre": 10528
+    "moyenne": 117.33513241208611,
+    "nombre": 10541
   },
   "EBAY_FR::PlayStation 3::loose": {
     "moyenne": 54.56864803789623,
@@ -1504,28 +1504,28 @@
     "nombre": 40
   },
   "EBAY_FR::Saturn::complet": {
-    "moyenne": 82.91882578867018,
-    "nombre": 5223
+    "moyenne": 72.64144314612585,
+    "nombre": 5230
   },
   "EBAY_FR::Saturn::indetermine": {
-    "moyenne": 115.27600454509704,
-    "nombre": 6909
+    "moyenne": 114.29403933238238,
+    "nombre": 6921
   },
   "EBAY_FR::Saturn::loose": {
-    "moyenne": 62.608844425644406,
-    "nombre": 28
+    "moyenne": 65.80251776179774,
+    "nombre": 29
   },
   "EBAY_FR::Super Nintendo": {
     "moyenne": 89.27334730998793,
     "nombre": 40
   },
   "EBAY_FR::Super Nintendo::complet": {
-    "moyenne": 157.8968582939253,
-    "nombre": 3210
+    "moyenne": 133.6608730283257,
+    "nombre": 3216
   },
   "EBAY_FR::Super Nintendo::indetermine": {
-    "moyenne": 93.9301573879292,
-    "nombre": 8781
+    "moyenne": 88.13495976269643,
+    "nombre": 8795
   },
   "EBAY_FR::Super Nintendo::loose": {
     "moyenne": 25.19246606338569,
@@ -1540,28 +1540,28 @@
     "nombre": 40
   },
   "EBAY_FR::Wii U::complet": {
-    "moyenne": 133.96007375496046,
-    "nombre": 1337
+    "moyenne": 125.63652279476511,
+    "nombre": 1340
   },
   "EBAY_FR::Wii U::indetermine": {
-    "moyenne": 189.4768486931963,
-    "nombre": 10262
+    "moyenne": 224.29535599508512,
+    "nombre": 10279
   },
   "EBAY_FR::Wii U::loose": {
     "moyenne": 80.84154542084457,
     "nombre": 501
   },
   "EBAY_FR::Wii::complet": {
-    "moyenne": 40.54701522093216,
-    "nombre": 2132
+    "moyenne": 36.38496293779234,
+    "nombre": 2133
   },
   "EBAY_FR::Wii::indetermine": {
-    "moyenne": 51.89533376522021,
-    "nombre": 9727
+    "moyenne": 67.10020915410269,
+    "nombre": 9745
   },
   "EBAY_FR::Wii::loose": {
-    "moyenne": 15.032813097152008,
-    "nombre": 241
+    "moyenne": 14.397891132579208,
+    "nombre": 242
   },
   "EBAY_FR::Xbox": {
     "moyenne": 86.70185567177847,
@@ -1572,24 +1572,24 @@
     "nombre": 40
   },
   "EBAY_FR::Xbox 360::complet": {
-    "moyenne": 38.433023831117545,
-    "nombre": 2051
+    "moyenne": 48.13956203837299,
+    "nombre": 2059
   },
   "EBAY_FR::Xbox 360::indetermine": {
-    "moyenne": 58.710266072898136,
-    "nombre": 10009
+    "moyenne": 88.86740132301762,
+    "nombre": 10021
   },
   "EBAY_FR::Xbox 360::loose": {
     "moyenne": 16.999830682235526,
     "nombre": 40
   },
   "EBAY_FR::Xbox::complet": {
-    "moyenne": 14.4803043148414,
-    "nombre": 2044
+    "moyenne": 65.59252938735199,
+    "nombre": 2047
   },
   "EBAY_FR::Xbox::indetermine": {
-    "moyenne": 74.54706673283317,
-    "nombre": 10057
+    "moyenne": 156.75068662844743,
+    "nombre": 10074
   },
   "EBAY_FR::Xbox::loose": {
     "moyenne": 81.81307321269725,
@@ -1600,12 +1600,12 @@
     "nombre": 40
   },
   "EBAY_GB::Amiga::complet": {
-    "moyenne": 31.753383354773277,
-    "nombre": 3035
+    "moyenne": 29.95971280275014,
+    "nombre": 3038
   },
   "EBAY_GB::Amiga::indetermine": {
-    "moyenne": 111.12843103177852,
-    "nombre": 8581
+    "moyenne": 87.63403207312605,
+    "nombre": 8598
   },
   "EBAY_GB::Amiga::loose": {
     "moyenne": 35.88992457748067,
@@ -1616,12 +1616,12 @@
     "nombre": 40
   },
   "EBAY_GB::Atari 2600::complet": {
-    "moyenne": 60.583082942319095,
-    "nombre": 2034
+    "moyenne": 58.14362793663511,
+    "nombre": 2039
   },
   "EBAY_GB::Atari 2600::indetermine": {
-    "moyenne": 61.45260093871556,
-    "nombre": 9495
+    "moyenne": 62.403533547496444,
+    "nombre": 9510
   },
   "EBAY_GB::Atari 2600::loose": {
     "moyenne": 22.385581281144248,
@@ -1632,32 +1632,32 @@
     "nombre": 40
   },
   "EBAY_GB::Atari ST::complet": {
-    "moyenne": 31.135394979650854,
-    "nombre": 3218
+    "moyenne": 34.6980434315228,
+    "nombre": 3226
   },
   "EBAY_GB::Atari ST::indetermine": {
-    "moyenne": 65.96104838326697,
-    "nombre": 8278
+    "moyenne": 95.19011686944141,
+    "nombre": 8289
   },
   "EBAY_GB::Atari ST::loose": {
-    "moyenne": 12.989154168182976,
-    "nombre": 144
+    "moyenne": 14.78928104295553,
+    "nombre": 145
   },
   "EBAY_GB::Dreamcast": {
     "moyenne": 61.098087962823705,
     "nombre": 40
   },
   "EBAY_GB::Dreamcast::complet": {
-    "moyenne": 108.76874181092266,
-    "nombre": 2289
+    "moyenne": 138.81747856463286,
+    "nombre": 2292
   },
   "EBAY_GB::Dreamcast::indetermine": {
-    "moyenne": 60.05118856502983,
-    "nombre": 9067
+    "moyenne": 122.62502212718172,
+    "nombre": 9082
   },
   "EBAY_GB::Dreamcast::loose": {
-    "moyenne": 13.33514457310637,
-    "nombre": 344
+    "moyenne": 19.141866954069354,
+    "nombre": 346
   },
   "EBAY_GB::Game Boy": {
     "moyenne": 90.85223487272297,
@@ -1672,68 +1672,68 @@
     "nombre": 660
   },
   "EBAY_GB::Game Boy Advance::indetermine": {
-    "moyenne": 75.31580504206981,
-    "nombre": 10905
+    "moyenne": 75.64999910882754,
+    "nombre": 10924
   },
   "EBAY_GB::Game Boy Advance::loose": {
-    "moyenne": 17.396873987736623,
-    "nombre": 95
+    "moyenne": 17.41084288957613,
+    "nombre": 96
   },
   "EBAY_GB::Game Boy Color": {
     "moyenne": 86.80607766290221,
     "nombre": 40
   },
   "EBAY_GB::Game Boy Color::complet": {
-    "moyenne": 68.57535657055045,
-    "nombre": 528
+    "moyenne": 71.78755308496788,
+    "nombre": 529
   },
   "EBAY_GB::Game Boy Color::indetermine": {
-    "moyenne": 73.8215377295178,
-    "nombre": 11119
+    "moyenne": 74.86603004341318,
+    "nombre": 11138
   },
   "EBAY_GB::Game Boy Color::loose": {
     "moyenne": 40.17189193548535,
     "nombre": 13
   },
   "EBAY_GB::Game Boy::complet": {
-    "moyenne": 122.11079003033666,
-    "nombre": 1269
+    "moyenne": 110.15118017738051,
+    "nombre": 1272
   },
   "EBAY_GB::Game Boy::indetermine": {
-    "moyenne": 59.73860663523218,
-    "nombre": 10041
+    "moyenne": 51.36025425459895,
+    "nombre": 10056
   },
   "EBAY_GB::Game Boy::loose": {
-    "moyenne": 17.266397094791614,
-    "nombre": 350
+    "moyenne": 17.32844690098694,
+    "nombre": 352
   },
   "EBAY_GB::GameCube": {
     "moyenne": 67.78006874262223,
     "nombre": 40
   },
   "EBAY_GB::GameCube::complet": {
-    "moyenne": 78.40494958900524,
-    "nombre": 2310
+    "moyenne": 236.2332187788957,
+    "nombre": 2314
   },
   "EBAY_GB::GameCube::indetermine": {
-    "moyenne": 41.82327227587498,
-    "nombre": 9202
+    "moyenne": 64.72877193659134,
+    "nombre": 9216
   },
   "EBAY_GB::GameCube::loose": {
-    "moyenne": 11.891149744343803,
-    "nombre": 228
+    "moyenne": 19.763580690288396,
+    "nombre": 230
   },
   "EBAY_GB::Master System": {
     "moyenne": 110.09094769572793,
     "nombre": 40
   },
   "EBAY_GB::Master System::complet": {
-    "moyenne": 82.81937033071456,
-    "nombre": 3153
+    "moyenne": 65.12331710287773,
+    "nombre": 3159
   },
   "EBAY_GB::Master System::indetermine": {
-    "moyenne": 72.08984894986375,
-    "nombre": 8490
+    "moyenne": 58.357326930952105,
+    "nombre": 8504
   },
   "EBAY_GB::Master System::loose": {
     "moyenne": 17.617460770509478,
@@ -1744,12 +1744,12 @@
     "nombre": 40
   },
   "EBAY_GB::Mega Drive::complet": {
-    "moyenne": 65.42389703902776,
-    "nombre": 3586
+    "moyenne": 94.68057780218969,
+    "nombre": 3596
   },
   "EBAY_GB::Mega Drive::indetermine": {
-    "moyenne": 47.660396507763835,
-    "nombre": 8052
+    "moyenne": 55.94159919840888,
+    "nombre": 8062
   },
   "EBAY_GB::Mega Drive::loose": {
     "moyenne": 21.54446578870225,
@@ -1760,28 +1760,28 @@
     "nombre": 40
   },
   "EBAY_GB::NES::complet": {
-    "moyenne": 124.78974271171671,
-    "nombre": 3893
+    "moyenne": 110.11383615232185,
+    "nombre": 3898
   },
   "EBAY_GB::NES::indetermine": {
-    "moyenne": 72.82423323188941,
-    "nombre": 7632
+    "moyenne": 68.30712193102345,
+    "nombre": 7646
   },
   "EBAY_GB::NES::loose": {
-    "moyenne": 15.543044778122285,
-    "nombre": 155
+    "moyenne": 14.350088061403943,
+    "nombre": 156
   },
   "EBAY_GB::Neo Geo": {
     "moyenne": 143.59979221473407,
     "nombre": 40
   },
   "EBAY_GB::Neo Geo::complet": {
-    "moyenne": 267.61582968172945,
-    "nombre": 2290
+    "moyenne": 255.93185195736322,
+    "nombre": 2297
   },
   "EBAY_GB::Neo Geo::indetermine": {
-    "moyenne": 138.69438190263696,
-    "nombre": 9272
+    "moyenne": 135.02383788675138,
+    "nombre": 9285
   },
   "EBAY_GB::Neo Geo::loose": {
     "moyenne": 136.49869063251163,
@@ -1796,8 +1796,8 @@
     "nombre": 684
   },
   "EBAY_GB::Nintendo 3DS::indetermine": {
-    "moyenne": 99.6390704662596,
-    "nombre": 10933
+    "moyenne": 98.60005249303312,
+    "nombre": 10953
   },
   "EBAY_GB::Nintendo 3DS::loose": {
     "moyenne": 103.85110715953529,
@@ -1808,28 +1808,28 @@
     "nombre": 40
   },
   "EBAY_GB::Nintendo 64::complet": {
-    "moyenne": 75.51010804347433,
-    "nombre": 2021
+    "moyenne": 90.06303260219867,
+    "nombre": 2024
   },
   "EBAY_GB::Nintendo 64::indetermine": {
-    "moyenne": 81.87121744774713,
-    "nombre": 9589
+    "moyenne": 63.03289589315365,
+    "nombre": 9604
   },
   "EBAY_GB::Nintendo 64::loose": {
-    "moyenne": 30.311709696868988,
-    "nombre": 150
+    "moyenne": 28.76391025598784,
+    "nombre": 152
   },
   "EBAY_GB::Nintendo DS": {
     "moyenne": 34.90470176880409,
     "nombre": 40
   },
   "EBAY_GB::Nintendo DS::complet": {
-    "moyenne": 63.138395442367,
-    "nombre": 596
+    "moyenne": 62.66613612601195,
+    "nombre": 597
   },
   "EBAY_GB::Nintendo DS::indetermine": {
-    "moyenne": 29.14867470168263,
-    "nombre": 10957
+    "moyenne": 31.941811097783624,
+    "nombre": 10976
   },
   "EBAY_GB::Nintendo DS::loose": {
     "moyenne": 33.76783943395288,
@@ -1840,12 +1840,12 @@
     "nombre": 40
   },
   "EBAY_GB::PS Vita::complet": {
-    "moyenne": 214.03565572636825,
-    "nombre": 1294
+    "moyenne": 201.16423626230107,
+    "nombre": 1296
   },
   "EBAY_GB::PS Vita::indetermine": {
-    "moyenne": 105.40071907816802,
-    "nombre": 10335
+    "moyenne": 120.58224105363668,
+    "nombre": 10353
   },
   "EBAY_GB::PS Vita::loose": {
     "moyenne": 52.913839124195306,
@@ -1856,12 +1856,12 @@
     "nombre": 40
   },
   "EBAY_GB::PSP::complet": {
-    "moyenne": 118.72564841101163,
-    "nombre": 585
+    "moyenne": 110.66530114935989,
+    "nombre": 586
   },
   "EBAY_GB::PSP::indetermine": {
-    "moyenne": 81.72275984176545,
-    "nombre": 11045
+    "moyenne": 67.30491526250866,
+    "nombre": 11064
   },
   "EBAY_GB::PSP::loose": {
     "moyenne": 72.08453878881915,
@@ -1872,28 +1872,28 @@
     "nombre": 40
   },
   "EBAY_GB::PlayStation 1::complet": {
-    "moyenne": 76.54705320714004,
-    "nombre": 1643
+    "moyenne": 66.24497094215867,
+    "nombre": 1645
   },
   "EBAY_GB::PlayStation 1::indetermine": {
-    "moyenne": 16.5638828640534,
-    "nombre": 9675
+    "moyenne": 24.94910377667832,
+    "nombre": 9692
   },
   "EBAY_GB::PlayStation 1::loose": {
-    "moyenne": 23.18710654734856,
-    "nombre": 422
+    "moyenne": 24.959040565246276,
+    "nombre": 423
   },
   "EBAY_GB::PlayStation 2": {
     "moyenne": 77.48387639293698,
     "nombre": 40
   },
   "EBAY_GB::PlayStation 2::complet": {
-    "moyenne": 102.40560353398622,
-    "nombre": 966
+    "moyenne": 102.48677355330504,
+    "nombre": 968
   },
   "EBAY_GB::PlayStation 2::indetermine": {
-    "moyenne": 64.12661474821344,
-    "nombre": 10793
+    "moyenne": 63.55379119101853,
+    "nombre": 10811
   },
   "EBAY_GB::PlayStation 2::loose": {
     "moyenne": 44.38,
@@ -1908,24 +1908,24 @@
     "nombre": 927
   },
   "EBAY_GB::PlayStation 3::indetermine": {
-    "moyenne": 44.71813761879667,
-    "nombre": 10435
+    "moyenne": 26.096307501149855,
+    "nombre": 10454
   },
   "EBAY_GB::PlayStation 3::loose": {
-    "moyenne": 5.5912965550874425,
-    "nombre": 378
+    "moyenne": 5.201102071824327,
+    "nombre": 379
   },
   "EBAY_GB::Saturn": {
     "moyenne": 34.6283283574394,
     "nombre": 40
   },
   "EBAY_GB::Saturn::complet": {
-    "moyenne": 150.01627108090344,
-    "nombre": 4073
+    "moyenne": 104.67172213701896,
+    "nombre": 4081
   },
   "EBAY_GB::Saturn::indetermine": {
-    "moyenne": 80.73521127660791,
-    "nombre": 7545
+    "moyenne": 79.82293910237432,
+    "nombre": 7557
   },
   "EBAY_GB::Saturn::loose": {
     "moyenne": 43.25007529355398,
@@ -1936,12 +1936,12 @@
     "nombre": 40
   },
   "EBAY_GB::Super Nintendo::complet": {
-    "moyenne": 177.0691686684353,
-    "nombre": 3640
+    "moyenne": 181.90845465932807,
+    "nombre": 3646
   },
   "EBAY_GB::Super Nintendo::indetermine": {
-    "moyenne": 108.2354201251906,
-    "nombre": 8012
+    "moyenne": 115.26162836188313,
+    "nombre": 8026
   },
   "EBAY_GB::Super Nintendo::loose": {
     "moyenne": 48.06115668651711,
@@ -1956,24 +1956,24 @@
     "nombre": 40
   },
   "EBAY_GB::Wii U::complet": {
-    "moyenne": 158.0734727646819,
-    "nombre": 754
+    "moyenne": 139.6109518499796,
+    "nombre": 755
   },
   "EBAY_GB::Wii U::indetermine": {
-    "moyenne": 101.59629091650966,
-    "nombre": 10844
+    "moyenne": 91.4416593889063,
+    "nombre": 10863
   },
   "EBAY_GB::Wii U::loose": {
     "moyenne": 21.5119958861472,
     "nombre": 22
   },
   "EBAY_GB::Wii::complet": {
-    "moyenne": 66.83284636416238,
-    "nombre": 775
+    "moyenne": 63.55341940953802,
+    "nombre": 776
   },
   "EBAY_GB::Wii::indetermine": {
-    "moyenne": 78.50545634273641,
-    "nombre": 10795
+    "moyenne": 63.13778979383584,
+    "nombre": 10814
   },
   "EBAY_GB::Wii::loose": {
     "moyenne": 3.7730936400567683,
@@ -1988,40 +1988,40 @@
     "nombre": 40
   },
   "EBAY_GB::Xbox 360::complet": {
-    "moyenne": 56.489121925399516,
-    "nombre": 439
+    "moyenne": 58.21425363658959,
+    "nombre": 440
   },
   "EBAY_GB::Xbox 360::indetermine": {
-    "moyenne": 30.276636274521437,
-    "nombre": 10538
+    "moyenne": 27.026458380402914,
+    "nombre": 10556
   },
   "EBAY_GB::Xbox 360::loose": {
-    "moyenne": 3.200821240026037,
-    "nombre": 663
+    "moyenne": 3.169198054022132,
+    "nombre": 664
   },
   "EBAY_GB::Xbox::complet": {
     "moyenne": 283.9143816627407,
     "nombre": 439
   },
   "EBAY_GB::Xbox::indetermine": {
-    "moyenne": 101.76855219507698,
-    "nombre": 10971
+    "moyenne": 92.14338096440379,
+    "nombre": 10990
   },
   "EBAY_GB::Xbox::loose": {
-    "moyenne": 6.4794203140098325,
-    "nombre": 230
+    "moyenne": 6.481007266908358,
+    "nombre": 231
   },
   "EBAY_IT::Amiga": {
     "moyenne": 144.4511529322711,
     "nombre": 40
   },
   "EBAY_IT::Amiga::complet": {
-    "moyenne": 106.71237257586402,
-    "nombre": 3910
+    "moyenne": 69.27509858218157,
+    "nombre": 3918
   },
   "EBAY_IT::Amiga::indetermine": {
-    "moyenne": 134.39526371894956,
-    "nombre": 7867
+    "moyenne": 116.94186182416985,
+    "nombre": 7879
   },
   "EBAY_IT::Amiga::loose": {
     "moyenne": 129.425,
@@ -2032,12 +2032,12 @@
     "nombre": 40
   },
   "EBAY_IT::Atari 2600::complet": {
-    "moyenne": 85.68131367420361,
-    "nombre": 2232
+    "moyenne": 91.77042165297303,
+    "nombre": 2237
   },
   "EBAY_IT::Atari 2600::indetermine": {
-    "moyenne": 109.00302018862753,
-    "nombre": 9507
+    "moyenne": 99.94445912641248,
+    "nombre": 9522
   },
   "EBAY_IT::Atari 2600::loose": {
     "moyenne": 73.9391671717081,
@@ -2048,12 +2048,12 @@
     "nombre": 40
   },
   "EBAY_IT::Atari ST::complet": {
-    "moyenne": 138.21372301777262,
-    "nombre": 4514
+    "moyenne": 117.76802202936712,
+    "nombre": 4523
   },
   "EBAY_IT::Atari ST::indetermine": {
-    "moyenne": 120.97869406610529,
-    "nombre": 7251
+    "moyenne": 138.40170386779124,
+    "nombre": 7262
   },
   "EBAY_IT::Atari ST::loose": {
     "moyenne": 34.15435953544173,
@@ -2064,12 +2064,12 @@
     "nombre": 40
   },
   "EBAY_IT::Dreamcast::complet": {
-    "moyenne": 143.6200196557321,
-    "nombre": 2013
+    "moyenne": 139.148559760415,
+    "nombre": 2017
   },
   "EBAY_IT::Dreamcast::indetermine": {
-    "moyenne": 104.75043804058502,
-    "nombre": 9763
+    "moyenne": 98.95184336458824,
+    "nombre": 9779
   },
   "EBAY_IT::Dreamcast::loose": {
     "moyenne": 127.16221078116519,
@@ -2084,12 +2084,12 @@
     "nombre": 40
   },
   "EBAY_IT::Game Boy Advance::complet": {
-    "moyenne": 162.84631928499266,
-    "nombre": 857
+    "moyenne": 159.24363708089612,
+    "nombre": 860
   },
   "EBAY_IT::Game Boy Advance::indetermine": {
-    "moyenne": 120.25046353732382,
-    "nombre": 10880
+    "moyenne": 99.90819889447448,
+    "nombre": 10897
   },
   "EBAY_IT::Game Boy Advance::loose": {
     "moyenne": 76.04406306163838,
@@ -2100,24 +2100,24 @@
     "nombre": 40
   },
   "EBAY_IT::Game Boy Color::complet": {
-    "moyenne": 162.2331865144869,
-    "nombre": 984
+    "moyenne": 158.92250606797788,
+    "nombre": 988
   },
   "EBAY_IT::Game Boy Color::indetermine": {
-    "moyenne": 161.64247698936242,
-    "nombre": 10655
+    "moyenne": 144.6340947883053,
+    "nombre": 10671
   },
   "EBAY_IT::Game Boy Color::loose": {
     "moyenne": 86.56896283670785,
     "nombre": 141
   },
   "EBAY_IT::Game Boy::complet": {
-    "moyenne": 148.14364376217924,
-    "nombre": 1128
+    "moyenne": 159.98896825413107,
+    "nombre": 1132
   },
   "EBAY_IT::Game Boy::indetermine": {
-    "moyenne": 121.34098909372989,
-    "nombre": 10572
+    "moyenne": 117.70139290941621,
+    "nombre": 10588
   },
   "EBAY_IT::Game Boy::loose": {
     "moyenne": 51.910872051872175,
@@ -2128,12 +2128,12 @@
     "nombre": 40
   },
   "EBAY_IT::GameCube::complet": {
-    "moyenne": 63.05773216884368,
-    "nombre": 2239
+    "moyenne": 58.818842268191126,
+    "nombre": 2242
   },
   "EBAY_IT::GameCube::indetermine": {
-    "moyenne": 146.01917605682988,
-    "nombre": 9540
+    "moyenne": 129.89497785700598,
+    "nombre": 9557
   },
   "EBAY_IT::GameCube::loose": {
     "moyenne": 111.51082611848061,
@@ -2144,12 +2144,12 @@
     "nombre": 40
   },
   "EBAY_IT::Master System::complet": {
-    "moyenne": 96.43463431001861,
-    "nombre": 4501
+    "moyenne": 131.01445925231002,
+    "nombre": 4507
   },
   "EBAY_IT::Master System::indetermine": {
-    "moyenne": 91.97372033616311,
-    "nombre": 7273
+    "moyenne": 72.5881596937522,
+    "nombre": 7287
   },
   "EBAY_IT::Master System::loose": {
     "moyenne": 46.38280304992103,
@@ -2160,12 +2160,12 @@
     "nombre": 40
   },
   "EBAY_IT::Mega Drive::complet": {
-    "moyenne": 77.42234356955238,
-    "nombre": 3148
+    "moyenne": 107.1701432290016,
+    "nombre": 3150
   },
   "EBAY_IT::Mega Drive::indetermine": {
-    "moyenne": 66.67592414268839,
-    "nombre": 8597
+    "moyenne": 64.37418253985386,
+    "nombre": 8615
   },
   "EBAY_IT::Mega Drive::loose": {
     "moyenne": 84.65676793219255,
@@ -2176,12 +2176,12 @@
     "nombre": 40
   },
   "EBAY_IT::NES::complet": {
-    "moyenne": 73.79010995117258,
-    "nombre": 1915
+    "moyenne": 57.41548710154439,
+    "nombre": 1920
   },
   "EBAY_IT::NES::indetermine": {
-    "moyenne": 69.43405478273178,
-    "nombre": 9843
+    "moyenne": 104.4307081145367,
+    "nombre": 9858
   },
   "EBAY_IT::NES::loose": {
     "moyenne": 32.26903779420453,
@@ -2192,12 +2192,12 @@
     "nombre": 40
   },
   "EBAY_IT::Neo Geo::complet": {
-    "moyenne": 490.8770285301794,
-    "nombre": 2644
+    "moyenne": 433.25094562418195,
+    "nombre": 2648
   },
   "EBAY_IT::Neo Geo::indetermine": {
-    "moyenne": 597.8067558891848,
-    "nombre": 9124
+    "moyenne": 366.9821173234898,
+    "nombre": 9140
   },
   "EBAY_IT::Neo Geo::loose": {
     "moyenne": 169.52403359291506,
@@ -2208,12 +2208,12 @@
     "nombre": 40
   },
   "EBAY_IT::Nintendo 3DS::complet": {
-    "moyenne": 187.49696052240017,
-    "nombre": 1492
+    "moyenne": 183.12110397743413,
+    "nombre": 1494
   },
   "EBAY_IT::Nintendo 3DS::indetermine": {
-    "moyenne": 137.3125413403291,
-    "nombre": 10265
+    "moyenne": 135.05690500193458,
+    "nombre": 10283
   },
   "EBAY_IT::Nintendo 3DS::loose": {
     "moyenne": 162.48525798624965,
@@ -2224,12 +2224,12 @@
     "nombre": 40
   },
   "EBAY_IT::Nintendo 64::complet": {
-    "moyenne": 199.89039045040587,
-    "nombre": 1593
+    "moyenne": 207.88678210041826,
+    "nombre": 1595
   },
   "EBAY_IT::Nintendo 64::indetermine": {
-    "moyenne": 60.96865685818197,
-    "nombre": 10172
+    "moyenne": 105.1713704987324,
+    "nombre": 10190
   },
   "EBAY_IT::Nintendo 64::loose": {
     "moyenne": 67.2156811143051,
@@ -2240,12 +2240,12 @@
     "nombre": 40
   },
   "EBAY_IT::Nintendo DS::complet": {
-    "moyenne": 142.47293671141207,
-    "nombre": 1109
+    "moyenne": 173.17747966921155,
+    "nombre": 1113
   },
   "EBAY_IT::Nintendo DS::indetermine": {
-    "moyenne": 60.8422284705749,
-    "nombre": 10606
+    "moyenne": 50.76223797014712,
+    "nombre": 10622
   },
   "EBAY_IT::Nintendo DS::loose": {
     "moyenne": 58.409883701989784,
@@ -2256,12 +2256,12 @@
     "nombre": 40
   },
   "EBAY_IT::PS Vita::complet": {
-    "moyenne": 193.517244866055,
-    "nombre": 2075
+    "moyenne": 177.20535032618199,
+    "nombre": 2080
   },
   "EBAY_IT::PS Vita::indetermine": {
-    "moyenne": 165.97875597053954,
-    "nombre": 9704
+    "moyenne": 164.85230770038774,
+    "nombre": 9719
   },
   "EBAY_IT::PS Vita::loose": {
     "moyenne": 156.88,
@@ -2272,12 +2272,12 @@
     "nombre": 40
   },
   "EBAY_IT::PSP::complet": {
-    "moyenne": 121.96122571298203,
-    "nombre": 1143
+    "moyenne": 119.41554185603472,
+    "nombre": 1144
   },
   "EBAY_IT::PSP::indetermine": {
-    "moyenne": 56.56557563841747,
-    "nombre": 10615
+    "moyenne": 61.63506393563553,
+    "nombre": 10634
   },
   "EBAY_IT::PSP::loose": {
     "moyenne": 84.45745803248231,
@@ -2288,12 +2288,12 @@
     "nombre": 40
   },
   "EBAY_IT::PlayStation 1::complet": {
-    "moyenne": 59.48863009887505,
-    "nombre": 3354
+    "moyenne": 56.92073902071826,
+    "nombre": 3359
   },
   "EBAY_IT::PlayStation 1::indetermine": {
-    "moyenne": 58.17114843406554,
-    "nombre": 8454
+    "moyenne": 49.570796364249844,
+    "nombre": 8469
   },
   "EBAY_IT::PlayStation 1::loose": {
     "moyenne": 51.021657126922555,
@@ -2304,12 +2304,12 @@
     "nombre": 40
   },
   "EBAY_IT::PlayStation 2::complet": {
-    "moyenne": 95.13136181570378,
-    "nombre": 3767
+    "moyenne": 83.28372059620216,
+    "nombre": 3774
   },
   "EBAY_IT::PlayStation 2::indetermine": {
-    "moyenne": 79.55992466769654,
-    "nombre": 8025
+    "moyenne": 80.50958418551197,
+    "nombre": 8038
   },
   "EBAY_IT::PlayStation 2::loose": {
     "moyenne": 42.46344644603117,
@@ -2320,12 +2320,12 @@
     "nombre": 40
   },
   "EBAY_IT::PlayStation 3::complet": {
-    "moyenne": 101.00731711763815,
-    "nombre": 1547
+    "moyenne": 106.46153661749356,
+    "nombre": 1549
   },
   "EBAY_IT::PlayStation 3::indetermine": {
-    "moyenne": 127.31808224319695,
-    "nombre": 10243
+    "moyenne": 139.6300806216843,
+    "nombre": 10261
   },
   "EBAY_IT::PlayStation 3::loose": {
     "moyenne": 117.19460048750453,
@@ -2336,12 +2336,12 @@
     "nombre": 40
   },
   "EBAY_IT::Saturn::complet": {
-    "moyenne": 221.87631019501657,
-    "nombre": 4235
+    "moyenne": 252.97366339517677,
+    "nombre": 4240
   },
   "EBAY_IT::Saturn::indetermine": {
-    "moyenne": 125.63610058877532,
-    "nombre": 7454
+    "moyenne": 98.01837826554241,
+    "nombre": 7469
   },
   "EBAY_IT::Saturn::loose": {
     "moyenne": 285.2068833323266,
@@ -2352,12 +2352,12 @@
     "nombre": 40
   },
   "EBAY_IT::Super Nintendo::complet": {
-    "moyenne": 88.00037602782899,
-    "nombre": 1444
+    "moyenne": 85.15031962365464,
+    "nombre": 1445
   },
   "EBAY_IT::Super Nintendo::indetermine": {
-    "moyenne": 68.41673080522003,
-    "nombre": 10314
+    "moyenne": 73.8226406987437,
+    "nombre": 10333
   },
   "EBAY_IT::Super Nintendo::loose": {
     "moyenne": 66.38274716787122,
@@ -2376,20 +2376,20 @@
     "nombre": 1163
   },
   "EBAY_IT::Wii U::indetermine": {
-    "moyenne": 46.85099957800482,
-    "nombre": 10536
+    "moyenne": 84.8809074109729,
+    "nombre": 10556
   },
   "EBAY_IT::Wii U::loose": {
     "moyenne": 85.39576289102656,
     "nombre": 81
   },
   "EBAY_IT::Wii::complet": {
-    "moyenne": 79.16556108448808,
-    "nombre": 4542
+    "moyenne": 78.97015270469603,
+    "nombre": 4548
   },
   "EBAY_IT::Wii::indetermine": {
-    "moyenne": 72.7973539122502,
-    "nombre": 7232
+    "moyenne": 71.01587810329706,
+    "nombre": 7246
   },
   "EBAY_IT::Wii::loose": {
     "moyenne": 30.89130375,
@@ -2404,12 +2404,12 @@
     "nombre": 40
   },
   "EBAY_IT::Xbox 360::complet": {
-    "moyenne": 52.68091582055226,
-    "nombre": 1229
+    "moyenne": 52.64027844746942,
+    "nombre": 1230
   },
   "EBAY_IT::Xbox 360::indetermine": {
-    "moyenne": 29.81471060808882,
-    "nombre": 10547
+    "moyenne": 27.942888830699427,
+    "nombre": 10566
   },
   "EBAY_IT::Xbox 360::loose": {
     "moyenne": 45.525225000000006,
@@ -2420,8 +2420,8 @@
     "nombre": 675
   },
   "EBAY_IT::Xbox::indetermine": {
-    "moyenne": 59.74707064393994,
-    "nombre": 11101
+    "moyenne": 65.32996785888946,
+    "nombre": 11121
   },
   "EBAY_IT::Xbox::loose": {
     "moyenne": 55.0,
